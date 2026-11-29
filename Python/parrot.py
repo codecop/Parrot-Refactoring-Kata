@@ -1,5 +1,6 @@
 from enum import Enum
 
+BASE_SPEED = 12.0
 
 class ParrotType(Enum):
     EUROPEAN = 1
@@ -40,4 +41,4 @@ class Parrot:
         return 9.0
 
     def _base_speed(self):
-        return 12.0
+        return BASE_SPEED
