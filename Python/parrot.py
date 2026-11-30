@@ -47,3 +47,18 @@ class Parrot:
 
     def _base_speed(self):
         return BASE_SPEED
+
+class EuropeanParrot(Parrot):
+
+    def __init__(self, number_of_coconuts=0, voltage=0, nailed=False):
+        super().__init__(ParrotType.EUROPEAN, number_of_coconuts, voltage, nailed)
+
+class AfricanParrot(Parrot):
+
+    def __init__(self, number_of_coconuts=0, voltage=0, nailed=False):
+        super().__init__(ParrotType.AFRICAN, number_of_coconuts, voltage, nailed)
+
+class NorwegianBlueParrot(Parrot):
+
+    def __init__(self, number_of_coconuts=0, voltage=0, nailed=False):
+        super().__init__(ParrotType.NORWEGIAN_BLUE, number_of_coconuts, voltage, nailed)
