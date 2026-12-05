@@ -1,21 +1,33 @@
-_Support this and all my katas via [Patreon](https://www.patreon.com/EmilyBache)_
+# SCD-Group-6-Refactoring
 
-Parrot Refactoring Kata
-=======================
+## Project Description
+Refactoring of the Parrot legacy code (Python). We replace type codes with
+polymorphism, remove magic numbers and long conditionals, while keeping the
+external behavior the same. All changes are managed with Git feature branches
+and Pull Requests.
 
-Can you spot any code smells in this code? I'll give you a clue - a spot of Pol(l)ymorphism should improve matters!
+Original kata: [emilybache/Parrot-Refactoring-Kata](https://github.com/emilybache/Parrot-Refactoring-Kata)
 
-Refactor this code, take small steps, run the tests often. See how small and beautiful and polymorphic you can make it.
+## How to Run
+Requires Python 3.10 or newer.
 
-I made a [video explaining this kata](https://youtu.be/UxNEHKg_2eA), and videos with worked solutions:
+```
+cd Python
+pip install pytest
+python -m pytest
+```
 
-* [in C#](https://youtu.be/IvFX8Ivit1k)
-* [in Java](https://youtu.be/7IT6c8wwHs4)
-* [in Python](https://youtu.be/pO_5DQ3vDtc)
+## Group Members
+| Name | Roll No |
+|------|---------|
+| (Ayesha Sajid) | (SWEN241102015) |
+| (Husna liaquat) | (SWEN241102063) |
+| (khadija-tul-kubra) | (SWEN241102012) |
+| (Samra Batool) | (SWEN241102013) |
+| (Nisat Fatima) | (SWEN241102051) |
+| (Amna Batool) | (SWEN241102043) |
+| (Alizey Fatema) | (SWEN241102022) |
+| (Umme Habiba) | (SWEN241102068) |
 
-There is also a Guided Learning Hour using this exercise: [Everyday Design Improvements in OO Code](https://youtu.be/NCEWAqEFPic)
-
-Acknowlegements
----------------
-
-This code is heavily inspired by one of the examples in Martin Fowler's book "Refactoring". It's a classic, and if it's not on your bookshelf already I suggest you treat yourself to a copy!
+## Changelog
+(Will be written on release time)
