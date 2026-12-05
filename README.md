@@ -24,7 +24,7 @@ python -m pytest
 | (Husna liaquat) | (SWEN241102063) |
 | (khadija-tul-kubra) | (SWEN241102012) |
 | (Samra Batool) | (SWEN241102013) |
-| (Nisat Fatima) | (SWEN241102051) |
+| (Nisbat Fatima) | (SWEN241102051) |
 | (Amna Batool) | (SWEN241102043) |
 | (Alizey Fatema) | (SWEN241102022) |
 | (Umme Habiba) | (SWEN241102068) |
