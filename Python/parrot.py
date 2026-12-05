@@ -1,5 +1,9 @@
 from enum import Enum
 
+BASE_SPEED = 12.0
+LOAD_FACTOR = 9.0
+MAX_SPEED = 24.0
+
 
 class ParrotType(Enum):
     EUROPEAN = 1
