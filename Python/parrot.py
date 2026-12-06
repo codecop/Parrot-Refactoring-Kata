@@ -54,3 +54,8 @@ class Parrot:
     def _base_speed(self):
         return BASE_SPEED
             
+
+class ParrotFactory:
+    @staticmethod
+    def create(type_of_parrot, number_of_coconuts, voltage, nailed):
+        return Parrot(type_of_parrot, number_of_coconuts, voltage, nailed)
