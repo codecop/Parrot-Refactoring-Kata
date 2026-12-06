@@ -24,9 +24,9 @@ class Parrot:
             case ParrotType.EUROPEAN:
                 return self._base_speed()
             case ParrotType.AFRICAN:
-                return max(0, self._base_speed() - self._load_factor() * self._number_of_coconuts)
+                return self._african_speed()
             case ParrotType.NORWEGIAN_BLUE:
-                return 0 if self._nailed else self._compute_base_speed_for_voltage(self._voltage)
+                return self._norwegian_blue_speed()
 
     def cry(self):
         match self._type:
@@ -37,11 +37,20 @@ class Parrot:
             case ParrotType.NORWEGIAN_BLUE:
                 return "Bzzzzzz" if self._voltage > 0 else "..."
 
+    def _african_speed(self):
+        return max(0, self._base_speed() - self._load_factor() * self._number_of_coconuts)
+
+    def _norwegian_blue_speed(self):
+        if self._nailed:
+            return 0
+        return self._compute_base_speed_for_voltage(self._voltage)
+
     def _compute_base_speed_for_voltage(self, voltage):
-    return min([MAX_SPEED, voltage * self._base_speed()])
+        return min([MAX_SPEED, voltage * self._base_speed()])
 
     def _load_factor(self):
         return LOAD_FACTOR
 
     def _base_speed(self):
         return BASE_SPEED
+            
