@@ -1,4 +1,7 @@
 from enum import Enum
+BASE_SPEED = 12.0
+LOAD_FACTOR = 9.0
+MAX_SPEED = 24.0
 
 
 class ParrotType(Enum):
@@ -8,6 +11,7 @@ class ParrotType(Enum):
 
 
 class Parrot:
+
 
     def __init__(self, type_of_parrot, number_of_coconuts, voltage, nailed):
         self._type = type_of_parrot
@@ -41,3 +45,47 @@ class Parrot:
 
     def _base_speed(self):
         return 12.0
+class EuropeanParrot(Parrot):
+    def __init__(self):
+        super().__init__(ParrotType.EUROPEAN, 0, 0, False)
+
+    def speed(self):
+        return BASE_SPEED
+
+    def cry(self):
+        return "Sqoork!"
+
+
+class AfricanParrot(Parrot):
+    def __init__(self, number_of_coconuts):
+        super().__init__(ParrotType.AFRICAN, number_of_coconuts, 0, False)
+
+    def speed(self):
+        return max(0, BASE_SPEED - LOAD_FACTOR * self._number_of_coconuts)
+
+    def cry(self):
+        return "Sqaark!"
+
+
+class NorwegianBlueParrot(Parrot):
+    def __init__(self, voltage, nailed):
+        super().__init__(ParrotType.NORWEGIAN_BLUE, 0, voltage, nailed)
+
+    def speed(self):
+        if self._nailed:
+            return 0
+        return min(MAX_SPEED, self._voltage * BASE_SPEED)
+
+    def cry(self):
+        return "Bzzzzzz" if self._voltage > 0 else "..."
+
+class ParrotFactory:
+    @staticmethod
+    def create(type_of_parrot, number_of_coconuts, voltage, nailed):
+        if type_of_parrot == ParrotType.EUROPEAN:
+            return EuropeanParrot()
+        if type_of_parrot == ParrotType.AFRICAN:
+            return AfricanParrot(number_of_coconuts)
+        if type_of_parrot == ParrotType.NORWEGIAN_BLUE:
+            return NorwegianBlueParrot(voltage, nailed)
+        raise ValueError("should be unreachable")
