@@ -30,4 +30,8 @@ python -m pytest
 | (Umme Habiba) | (SWEN241102068) |
 
 ## Changelog
-(Will be written on release time)
+### v1.0.0
+- Replaced magic numbers with named constants
+- Extracted speed calculations into separate methods
+- Introduced ParrotFactory to create parrots
+- Replaced type code with EuropeanParrot, AfricanParrot and NorwegianBlueParrot
